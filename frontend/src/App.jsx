@@ -8,7 +8,7 @@ import axios from 'axios';
 import AdminPanel from './AdminPanel';
 
 const models = ['openai/gpt-oss-120b', 'openai/gpt-oss-120b'];
-const welcomeContent = `Hello! I am your AI assistant of Mostafizur Rahman. Ask me anything! 🙂
+const welcomeContent = `Hello! I am your AI assistant of MD RICH. Ask me anything! 🙂
 
 I'm here to help you with:
 • Answering questions
