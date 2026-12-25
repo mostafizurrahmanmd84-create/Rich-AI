@@ -46,3 +46,5 @@ A modern AI chat web application built with React, Vite, Tailwind CSS, and an Ex
 Admin settings and chatbot information are saved in `backend/data/messenger-controls.json`. The web chat remains available independently. For the Vite development server, ensure its `/api` proxy target matches the backend port.
 
 # Rich
+
+# Rich-AI
