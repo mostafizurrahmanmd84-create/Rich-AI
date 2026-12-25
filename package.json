@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "npm --workspace frontend run dev",
     "server": "npm --workspace backend run server",
+    "start": "npm --workspace backend run server",
     "build": "npm --workspace frontend run build",
     "lint": "npm --workspace frontend run lint"
   }
